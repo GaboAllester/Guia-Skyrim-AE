@@ -1,9 +1,15 @@
+
 <!DOCTYPE html>
+<!-- Skyrim AE App v1.0.8 — index.html COMPLETO de la página de descargas.
+     Borra todo el contenido del index.html anterior y pega este archivo entero.
+     Junto a este index.html deben quedar: skyrim-ae.apk, version.json y las
+     imágenes alquimia.jpg, encantamiento.jpg, mapa.jpg y misiones.jpg. -->
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Guía Skyrim AE — Compañero Offline</title>
+  <meta name="description" content="Skyrim AE App: tu app completa para Skyrim Anniversary Edition. Misiones, coleccionables, alquimia, encantamientos, mapa, habilidades, equipo, crafteo y builds, 100% offline." />
+  <title>Skyrim AE App — Compañero Offline</title>
   <style>
     :root {
       --bg: #0d0f14;
@@ -67,6 +73,12 @@
       margin: 0 auto 22px;
     }
 
+    .version {
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
     .btn-download {
       display: inline-block;
       background: var(--accent);
@@ -81,6 +93,14 @@
     .meta-note {
       margin-top: 10px;
       font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .install-note {
+      margin: 14px auto 0;
+      max-width: 520px;
+      font-size: 0.88rem;
+      line-height: 1.5;
       color: var(--muted);
     }
 
@@ -122,6 +142,12 @@
       color: var(--muted);
       font-size: 0.85rem;
     }
+
+    footer p {
+      margin-top: 8px;
+      font-size: 0.78rem;
+      line-height: 1.5;
+    }
   </style>
 </head>
 <body>
@@ -132,8 +158,13 @@
       <p class="subtitle">
         Lleva el control de tus recetas, encantamientos, ubicaciones y misiones en una aplicación ligera y directa.
       </p>
-      <a class="btn-download" href="Skyrim%20PS5%20AE%20v1_0_7.apk" download="Skyrim PS5 AE v1_0_7.apk" id="descargar-apk">Descargar APK v1.0.7</a>
-      <div class="meta-note">Android • Ligera (~6.5 MB) • Sin conexión</div>
+      <p class="version" id="version-actual">Versión actual: 1.0.8</p>
+      <a class="btn-download" href="skyrim-ae.apk" download="skyrim-ae.apk" id="descargar-apk">Descargar APK v1.0.8</a>
+      <div class="meta-note">Android • 100% offline • Sin conexión</div>
+      <p class="install-note">
+        Instalación encima de la versión anterior, sin desinstalar: el progreso se conserva.
+        Si Android pide permiso para instalar apps desconocidas, se activa solo para el navegador.
+      </p>
     </header>
 
     <main class="features">
@@ -164,6 +195,10 @@
 
     <footer>
       Proyecto independiente para jugadores de Skyrim AE.
+      <p>
+        App no oficial creada por un fan, sin fines de lucro. The Elder Scrolls V: Skyrim
+        es propiedad de Bethesda Softworks / ZeniMax Media.
+      </p>
     </footer>
   </div>
 </body>
